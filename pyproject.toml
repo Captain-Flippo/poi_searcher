@@ -1,0 +1,12 @@
+[project]
+name = "poi-search"
+version = "0.1.0"
+description = "A Python package for searching points of interest (POI) using various criteria."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.121.2",
+    "geopy>=2.4.1",
+    "httpx>=0.28.1",
+    "uvicorn>=0.38.0",
+]
